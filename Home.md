@@ -1,0 +1,1 @@
+Welcome to MN-Cool's Vision Game!
