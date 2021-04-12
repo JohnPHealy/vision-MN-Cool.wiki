@@ -1,0 +1,1 @@
+This level is designed to be a 3D open-world game, but is portrayed as a 2D straight line to the goal. It contains walls that are too tall to jump over, enemies that Pelly can attack, and items that can help make the trip easier. The goal is to go through the level to the goal, while still having enough of the three hearts Pelly has.
