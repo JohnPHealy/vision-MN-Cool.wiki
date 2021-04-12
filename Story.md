@@ -1,0 +1,1 @@
+This is how the story of my Vision Game would turn out:
