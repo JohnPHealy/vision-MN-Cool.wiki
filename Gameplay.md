@@ -1,8 +1,9 @@
 This is the basic gameplay of my game:
 
-* Up Arrow - Forward
-* Down Arrow - Backward
-* Left Arrow - Left
-* Right Arrow - Right
+* W Key/Up Arrow - Forward
+* S Key/Down Arrow - Backward
+* A Key/Left Arrow - Left
+* D Key/Right Arrow - Right
 * Spacebar - Jump
-* A key - Attack
+* X Key - Attack
+* P Key - Pause
