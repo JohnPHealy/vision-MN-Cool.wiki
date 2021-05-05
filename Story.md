@@ -1,1 +1,1 @@
-The story begins with the main character, Pelly the Pill. Pelly is trying to get to his home, but is going through some roadblocks on the way. Pelly has to through the entire land in order to get home, either by jumping over obstacles or defeating enemies.
+The story begins with the main character, Pelly the Pill. Pelly is trying to escape the Maze of Colours, but has to go through some roadblocks along the way. Pelly has to through the entire maze in order to get out, either by jumping over obstacles or defeating enemies.
