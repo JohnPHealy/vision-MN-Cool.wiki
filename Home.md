@@ -1,5 +1,6 @@
 # Welcome to MN-Cool's Vision Game!
 
 ## Contents
-[Gameplay](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Gameplay)
-[Level Design](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Level-Design)
+1. [Gameplay](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Gameplay)
+2. [Level Design](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Level-Design)
+3. 
