@@ -1,4 +1,4 @@
-This is the basic gameplay of my game:
+List of controls:
 
 * W Key/Up Arrow - Forward
 * S Key/Down Arrow - Backward
