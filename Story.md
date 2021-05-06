@@ -1,3 +1,3 @@
 ## Synopsis
 
-The story begins with the main character, Pauly the Pill. Pelly is trying to escape the Maze of Colours, but needs to go through some roadblocks along the way. Pauly has to through the entire maze in order to get out, either by jumping over obstacles or defeating enemies. The goal point, and the trophy that comes with it, are both at the end of the maze. Since, this will be Pauly's ticket of escaping,
+The story begins with the main character, Pauly the Pill. Pelly is trying to escape the Maze of Colours, but needs to go through some roadblocks along the way. Pauly has to through the entire maze in order to get out, either by jumping over obstacles or defeating enemies. The goal point, and the trophy that comes with it, are both at the end of the maze. As this will be his ticket of escaping, Pauly has to make it all the way to the goal, while trying to focus on his surroundings in the Maze.
