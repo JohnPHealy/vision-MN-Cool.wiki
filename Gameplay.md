@@ -7,3 +7,4 @@ This is the basic gameplay of my game:
 * Spacebar - Jump
 * X Key - Attack
 * P Key - Pause
+* Mouse - Move Camera
