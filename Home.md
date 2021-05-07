@@ -4,5 +4,6 @@
 
 ## Contents
 1. [Gameplay](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Gameplay)
-2. [Level Design](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Level-Design)
-3. [Story](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Story)
+2. [Story](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Story)
+3. [Level Design](https://github.com/JohnPHealy/vision-MN-Cool/wiki/Level-Design)
+4. [References](https://github.com/JohnPHealy/vision-MN-Cool/wiki/References)
