@@ -1,9 +1,9 @@
 List of controls:
 
-* W Key/Up Arrow - Forward
-* S Key/Down Arrow - Backward
-* A Key/Left Arrow - Left
-* D Key/Right Arrow - Right
+* W Key/Up Arrow - Move Forward
+* S Key/Down Arrow - Move Backward
+* A Key/Left Arrow - Rotate Left
+* D Key/Right Arrow - Rotate Right
 * Spacebar - Jump
 * X Key - Attack
 * P Key - Pause
