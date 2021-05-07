@@ -1,4 +1,4 @@
-## Sound Effects
+## Sound Effects/Music
 
 * [OpenGameArt](https://opengameart.org/)
 * [Fesliyan Studios](https://www.fesliyanstudios.com/)
